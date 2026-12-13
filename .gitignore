@@ -1,0 +1,6 @@
+# Ignore user build files
+.vs/
+Receiver/bin/
+Receiver/obj/
+Sender/bin/
+Sender/obj/
